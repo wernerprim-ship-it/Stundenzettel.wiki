@@ -1,4 +1,4 @@
-# Welcome to the Stundenzettel wiki!
+# Stundenzettel wiki!
 
 Diese Anwendung ist eine browserbasierte Web-App für Leistungsnachweise und Stundenzettel,
 zugeschnitten auf die Schreinerei Edwin Felten (inklusive konfigurierbarem Briefkopf/Logo, Stammdaten, Cloud-Sync und Exportfunktionen. 
@@ -26,9 +26,10 @@ zugeschnitten auf die Schreinerei Edwin Felten (inklusive konfigurierbarem Brief
 Lokale Speicherung im localStorage (mit Speicherplatzanzeige) plus Anbindung an Firebase Cloud Firestore mit Offline-Cache und anonymer Anmeldung. 
  
 ​
-## Gespeicherte Nachweise
+### Gespeicherte Nachweise
 
-Alle gespeicherten Leistungsnachweise werden synchronisiert und archiviert.
+Alle gespeicherten Leistungsnachweise werden synchronisiert und archiviert
 
-* ​Schnellfilter-Chips: Alle, Offen (ohne Unterschrift), Unterschrieben, Mit Fotos und Aktueller Monat
+* ​Schnellfilter-Chips mit: Alle, Offen (ohne Unterschrift), Unterschrieben, Mit Fotos und Aktueller Monat
+
 ​* Filter-Summenzeile & Status-Badges: Zeigt Anzahl und summierte Stunden der gefilterten Nachweise sowie grüne (Kunde ✓) bzw. gelbe (Offen) Badges und ein Direkt-Ausgabe-Icon (Senden) auf jeder Karte.
