@@ -14,15 +14,16 @@ zugeschnitten auf die Schreinerei Edwin Felten (inklusive konfigurierbarem Brief
 * optionaler 15-Minuten-Rundung
 * Qualifikationsstufen (Meister, Geselle, Auszubildender, Pauschale)
 * Spracheingabe (Web Speech API) 
-* optionaler Preis-/MwSt.-Berechnung inklusive Anfahrt und Materialkosten.  
-​* Digitale Unterschriften & Fotodokumentation: 
-Zwei HTML5-Canvas-Signaturfelder (Auftragnehmer & Auftraggeber) mit editierbarem Ort/Datum und Bearbeiten-Sperre  
+* optionaler Preis-/ MwSt.-Berechnung inklusive Anfahrt und Materialkosten
+​* Digitale Unterschriften & Fotodokumentation
+ Zwei Signaturfelder (Auftragnehmer & Auftraggeber) mit editierbarem Ort/Datum und Bearbeiten-Sperre  
 * Foto-Upload/Kamera mit automatischer Komprimierung, optionalem Zeitstempel/GPS, Tags (Vorher, Nachher, Mangel, Analyse, Material), Bildunterschriften und Lightbox-Ansicht.
 * Export, Teilen & Drucken: Ausgabe-Center mit Beleg-Check, 
 * Word-Export (.docx via docx.js)
 * Excel-Export (.xlsx via ExcelJS), CSV-Export, DIN-A4-Druckansicht 
 * Teilen-Funktion (Web Share API, WhatsApp, E-Mail, Zwischenablage).  
-​* Lokaler Speicher & Firebase-Sync: Lokale Speicherung im localStorage (mit Speicherplatzanzeige) plus Anbindung an Firebase Cloud Firestore (tenants/schreinerei_edwin_felten) mit Offline-Cache und anonymer Anmeldung. 
+​* Lokaler Speicher & Firebase-Sync: 
+Lokale Speicherung im localStorage (mit Speicherplatzanzeige) plus Anbindung an Firebase Cloud Firestore mit Offline-Cache und anonymer Anmeldung. 
  
 ​
 
