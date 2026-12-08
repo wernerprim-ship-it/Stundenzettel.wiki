@@ -26,6 +26,17 @@ zugeschnitten auf die Schreinerei Edwin Felten (inklusive konfigurierbarem Brief
 Lokale Speicherung im localStorage (mit Speicherplatzanzeige) plus Anbindung an Firebase Cloud Firestore mit Offline-Cache und anonymer Anmeldung. 
  
 ​
+## Ausgabe
+
+### Zentrales Ausgabe-, Export- & Versand-Center
+
+​* Beleg-Checkliste vor der Ausgabe: 
+Zeigt auf einen Blick den Status für Kunde & Ort, Unterschriften (AN / AG), Preise sowie die Foto-Anlage inklusive Gesamtstunden.
+
+​* Direkte Export-Optionen: 
+Auswahl der Zeitdarstellung (Start, Ende & Dauer, Nur Dauer, Ohne Zeiten) und direkter Umschalter zum Ein-/Ausblenden der Preiskalkulation im selben Dialog.
+​Gebündelte Aktionen: Word (.docx), Excel (.xlsx), DIN-A4 Druck/PDF, CSV sowie Teilen-Menü, WhatsApp, E-Mail, Text-Vorschau und Foto-Download als .jpg.
+
 ### Gespeicherte Nachweise
 
 Alle gespeicherten Leistungsnachweise werden synchronisiert und archiviert
