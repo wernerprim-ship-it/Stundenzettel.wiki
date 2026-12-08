@@ -96,5 +96,6 @@ Ohne Zeiten | Reiner Leistungsnachweis ohne Zeit- und Stundenspalten.
 <li>Da der lokale Browser-Speicher begrenzt ist (ca. 5 MB), warnt eine Fortschrittsanzeige ab <strong>80 % Auslastung</strong>.</li>
 <li>Über den Reiter <strong>Sicherung</strong> kannst du jederzeit eine <strong>JSON-Backup-Datei</strong> (wahlweise nur Stammdaten oder Komplettsicherung inklusive aller Belege und Fotos) herunterladen und auf demselben oder einem neuen Gerät wieder einspielen (<em>Zusammenführen</em> oder <em>Komplett ersetzen</em>).</li>
 </ul>
-<p>Möchtest du diese Bedienungsanleitung zusätzlich als fertig gestaltetes <strong>PDF- oder Word-Dokument</strong> herunterladen, oder soll ich noch auf einen bestimmten Bereich (z. B. Cloud-Sync oder Tastenkürzel) genauer eingehen?</p>
+
+
 </message-content>
