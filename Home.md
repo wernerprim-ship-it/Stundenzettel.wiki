@@ -26,4 +26,9 @@ zugeschnitten auf die Schreinerei Edwin Felten (inklusive konfigurierbarem Brief
 Lokale Speicherung im localStorage (mit Speicherplatzanzeige) plus Anbindung an Firebase Cloud Firestore mit Offline-Cache und anonymer Anmeldung. 
  
 ​
+## Gespeicherte Nachweise
 
+Alle gespeicherten Leistungsnachweise werden synchronisiert und archiviert.
+
+* ​Schnellfilter-Chips: Alle, Offen (ohne Unterschrift), Unterschrieben, Mit Fotos und Aktueller Monat
+​* Filter-Summenzeile & Status-Badges: Zeigt Anzahl und summierte Stunden der gefilterten Nachweise sowie grüne (Kunde ✓) bzw. gelbe (Offen) Badges und ein Direkt-Ausgabe-Icon (Senden) auf jeder Karte.
