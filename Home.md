@@ -5,24 +5,23 @@ zugeschnitten auf die Schreinerei Edwin Felten (inklusive konfigurierbarem Brief
 
 ## Funktionsübersicht
 
-​* Auftragsdaten & Stammdaten (Kunde, Projekt, Datum, Einsatzort)
-
-Autocomplete über datalist und ein eigenes Autocomplete-Popover für mehrzeilige Textfelder (Tätigkeit und Material), automatische Ergänzung von Adresse/Projekt/Stundensatz sowie Verwaltung von Kunden, Projekten, Firmendaten, Belegnummernkreis und JSON-Export/-Import. 
- 
+* Auftragsdaten & Stammdaten (Kunde, Projekt, Datum, Einsatzort)
+* Autocomplete über datalist und ein eigenes Autocomplete-Popover für mehrzeilige Textfelder (Tätigkeit und Material)
+* automatische Ergänzung von Adresse/Projekt/Stundensatz sowie Verwaltung von Kunden, Projekten, Firmendaten, Belegnummernkreis und JSON-Export/-Import.  
 ​* Leistungspositionen & Kalkulation 
 * Karten- und Tabellenansicht
-* Start-/Endezeit, Pausenzeit (inkl. Schnell-Buttons), optionaler 15-Minuten-Rundung, 
-* Qualifikationsstufen (Meister, Geselle, Auszubildender, Pauschale), 
-* Spracheingabe (Web Speech API) sowie optionaler Preis-/MwSt.-Berechnung inklusive Anfahrt und Materialkosten. 
- 
-​* Digitale Unterschriften & Fotodokumentation: Zwei HTML5-Canvas-Signaturfelder (Auftragnehmer & Auftraggeber) mit editierbarem Ort/Datum und Bearbeiten-Sperre  
+* Start-/Endezeit, Pausenzeit (inkl. Schnell-Buttons)
+* optionaler 15-Minuten-Rundung
+* Qualifikationsstufen (Meister, Geselle, Auszubildender, Pauschale)
+* Spracheingabe (Web Speech API) 
+* optionaler Preis-/MwSt.-Berechnung inklusive Anfahrt und Materialkosten.  
+​* Digitale Unterschriften & Fotodokumentation: 
+Zwei HTML5-Canvas-Signaturfelder (Auftragnehmer & Auftraggeber) mit editierbarem Ort/Datum und Bearbeiten-Sperre  
 * Foto-Upload/Kamera mit automatischer Komprimierung, optionalem Zeitstempel/GPS, Tags (Vorher, Nachher, Mangel, Analyse, Material), Bildunterschriften und Lightbox-Ansicht.
-  
-​* Export, Teilen & Drucken: Ausgabe-Center mit Beleg-Check, 
-** Word-Export (.docx via docx.js)
-** Excel-Export (.xlsx via ExcelJS), CSV-Export, DIN-A4-Druckansicht 
-** Teilen-Funktion (Web Share API, WhatsApp, E-Mail, Zwischenablage). 
- 
+* Export, Teilen & Drucken: Ausgabe-Center mit Beleg-Check, 
+* Word-Export (.docx via docx.js)
+* Excel-Export (.xlsx via ExcelJS), CSV-Export, DIN-A4-Druckansicht 
+* Teilen-Funktion (Web Share API, WhatsApp, E-Mail, Zwischenablage).  
 ​* Lokaler Speicher & Firebase-Sync: Lokale Speicherung im localStorage (mit Speicherplatzanzeige) plus Anbindung an Firebase Cloud Firestore (tenants/schreinerei_edwin_felten) mit Offline-Cache und anonymer Anmeldung. 
  
 ​
