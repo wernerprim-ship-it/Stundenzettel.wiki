@@ -37,10 +37,4 @@ Zeigt auf einen Blick den Status für Kunde & Ort, Unterschriften (AN / AG), Pre
 Auswahl der Zeitdarstellung (Start, Ende & Dauer, Nur Dauer, Ohne Zeiten) und direkter Umschalter zum Ein-/Ausblenden der Preiskalkulation im selben Dialog.
 ​Gebündelte Aktionen: Word (.docx), Excel (.xlsx), DIN-A4 Druck/PDF, CSV sowie Teilen-Menü, WhatsApp, E-Mail, Text-Vorschau und Foto-Download als .jpg.
 
-### Gespeicherte Nachweise
-
-Alle gespeicherten Leistungsnachweise werden synchronisiert und archiviert
-
-* ​Schnellfilter-Chips mit: Alle, Offen (ohne Unterschrift), Unterschrieben, Mit Fotos und Aktueller Monat
-
-​* Filter-Summenzeile & Status-Badges: Zeigt Anzahl und summierte Stunden der gefilterten Nachweise sowie grüne (Kunde ✓) bzw. gelbe (Offen) Badges und ein Direkt-Ausgabe-Icon (Senden) auf jeder Karte.
+[Handbuch](https://github.com/wernerprim-ship-it/Stundenzettel/wiki/Bedienungsanleitung:-Digitaler-Leistungsnachweis)
