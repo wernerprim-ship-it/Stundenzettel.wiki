@@ -117,11 +117,11 @@ Ohne Zeiten | Reiner Leistungsnachweis ohne Zeit- und Stundenspalten.
 
 ## Im Büro
 
-* App z.B. auf PC öffnen
-* aus dem Archiv den erfassten Nachweis laden
-* Fotos aus Galerie ( Fotos des Handys ) einfügen und ev. mit Text qualifizieren
-** Alternativ. die Fotos aus der Sicherung übernehmen.
-* Speichern
-* Ausgabe z.B. Word erzeugen und weiterverarbeiten.
+1.  App z.B. auf PC öffnen
+2.  aus dem Archiv den erfassten Nachweis laden
+ 3. Fotos aus Galerie ( Fotos des Handys ) einfügen und ev. mit Text qualifizieren
+ 3. Alternativ. die Fotos aus der Sicherung übernehmen.
+4. Speichern
+5.  Ausgabe z.B. Word erzeugen und weiterverarbeiten.
 
-##
+ 
