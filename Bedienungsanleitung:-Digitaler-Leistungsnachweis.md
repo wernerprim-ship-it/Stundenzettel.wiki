@@ -99,3 +99,29 @@ Ohne Zeiten | Reiner Leistungsnachweis ohne Zeit- und Stundenspalten.
 
 
 </message-content>
+
+## Arbeitsweise Baustelle
+
+### Arbeitsdaten erfassen
+* Anwendung auf Laptop , Tablett oder Handy starten
+* Neue Auftragsdaten 
+**  Auftragsdaten entweder neu eingeben , wie Name, Adresse, Projekt etc. 
+**  Vorhandene Daten direkt aus den Stammdaten übernehme
+* Arbeitspositionen direkt eingeben. z.B. Position 1  Start der Arbeit 8:00 Uhr Ende 15:00 Uhr. Pause 60 Minunten  Tätigkeit Montagen
+* digital unterschreiben lassen.
+* Speichern und synchronisieren
+
+### Fotos 
+* normal mit Handy aufnehmen, ohne Appintegration
+* alternativ  direkt in App. ( Achtung die Fotos werden nicht direkt in die Cloud übertragen )
+
+## Im Büro
+
+* App z.B. auf PC öffnen
+* aus dem Archiv den erfassten Nachweis laden
+* Fotos aus Galerie ( Fotos des Handys ) einfügen und ev. mit Text qualifizieren
+** Alternativ. die Fotos aus der Sicherung übernehmen.
+* Speichern
+* Ausgabe z.B. Word erzeugen und weiterverarbeiten.
+
+##
